@@ -16,6 +16,7 @@ The extension is published under GNU LGPL v3 open source license
 - [What results can you expect?](#expect)
    - [List of custom objects](#objects)
    - [List of links between custom objects](#links)
+   - [Metamodel diagram](#diagram)
    - [Sample graphical view in Enlighten](#graphical)
    - [List of quality rules](#rules)
    - [List of quality rules - per technical criteria](#rulespertc)
@@ -124,8 +125,13 @@ Custom objects will be created in Analysis Service as follow:
 | callGotoLink    | Groovy Function            |  Groovy Form |                                                                 |
 
 
+<a name="diagram"></a>
+## Metamodel diagram    
+
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
+
+
 
 ![Sample Graphical View](https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/EN_GV_XQuery%23001.png)
 
@@ -145,7 +151,8 @@ none
 # Limitations and potential enhancements
 
 - As UA technology does not provide type resolution, support of an Object-oriented language like Groovy is a challenge: lots of links will be missing.   
-- Integrate 3rd party quality rules     
+- Integrate 3rd party quality rules    
+- See also the Excel document `Groovy study - TODO list.xlsx` in documentation folder    
 
 <a name="releasenotes"></a>
 # Extension versions Release Notes
