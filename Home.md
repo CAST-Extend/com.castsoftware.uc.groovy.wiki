@@ -118,24 +118,23 @@ Custom objects will be created in Analysis Service as follow:
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
 | accessOpenLink  | Groovy Class & Interface   |  Groovy Class & Interface |                                            |
 | inheritLink     | Groovy Class               | Groovy Class|                                                          |
-| useSelectLink   | Groovy Class & Interface   |  TBD            |                                                                 |
-| useInsertLink   | Groovy Class & Interface   |  TBD            |                                                                 |
-| useDeleteLink   | Groovy Class & Interface   |  TBD            |                                                                 |
-| useUpdateLink   | Groovy Class & Interface   |  TBD            |                                                                 |
-| callGotoLink    | Groovy Function            |  Groovy Form |                                                                 |
+| useSelectLink   | Groovy Class & Interface   | SQL Analyzer table or view |                                           |
+| useInsertLink   | Groovy Class & Interface   | SQL Analyzer table or view |                                           |
+| useDeleteLink   | Groovy Class & Interface   | SQL Analyzer table or view |                                           |
+| useUpdateLink   | Groovy Class & Interface   | SQL Analyzer table or view |                                           |
+| callGotoLink    | Groovy Function            | Groovy Form |                                                          |
 
 
 <a name="diagram"></a>
 ## Metamodel diagram    
 
+![Visio diagram](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.groovy/main/Groovy_Metamodel_diagram_Visio.png)
+
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
 
+![End to end Graphical View](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.groovy/main/ENL_Groovy_end2end_GV.png)
 
-
-![Sample Graphical View](https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/EN_GV_XQuery%23001.png)
-
-New quality rules will be visible in CAST Dashboards.
 
 <a name="rules"></a>
 ## List of quality rules
