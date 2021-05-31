@@ -105,11 +105,11 @@ Custom objects will be created in Analysis Service as follow:
 ## List of custom objects
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
-| 2897004     |<img src="https://github.com/CAST-Extend/com.castsoftware.uc.groovy/blob/master/GroovyClass.ICO" alt="Class" width="32" height="32"> |Groovy Class         |
-| 2897005     | <img src="https://github.com/CAST-Extend/com.castsoftware.uc.groovy/blob/master/GroovyInterface.ICO" alt="Interface" width="32" height="32">  |Groovy Interface |
-| 2897006     | <img src="https://github.com/CAST-Extend/com.castsoftware.uc.groovy/blob/master/GroovyForm.ICO" alt="Form" width="32" height="32">  |Groovy Form |
-| 2897007     | <img src="https://github.com/CAST-Extend/com.castsoftware.uc.groovy/blob/master/GroovyScript.ICO" alt="Script" width="32" height="32">  |Groovy Script|
-| 2897008     | <img src="https://github.com/CAST-Extend/com.castsoftware.uc.groovy/blob/master/GroovyFunction.ICO" alt="Function" width="32" height="32">  |Groovy Function|
+| 2897004     |<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.groovy/main/GroovyClass.ICO" alt="Class" width="32" height="32"> |Groovy Class         |
+| 2897005     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.groovy/main/GroovyInterface.ICO" alt="Interface" width="32" height="32">  |Groovy Interface |
+| 2897006     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.groovy/main/GroovyForm.ICO" alt="Form" width="32" height="32">  |Groovy Form |
+| 2897007     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.groovy/main/GroovyScript.ICO" alt="Script" width="32" height="32">  |Groovy Script|
+| 2897008     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.groovy/main/GroovyScriptFunction.ICO" alt="Function" width="32" height="32">  |Groovy Function|
 
 <a name="links"></a>
 ## List of links between custom objects
