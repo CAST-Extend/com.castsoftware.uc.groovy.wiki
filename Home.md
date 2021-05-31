@@ -160,7 +160,7 @@ none
 2010   
 Initial version for specific customer study.   
 
-## Version 1.0.0
+## Version 1.0.2
 2020   
 First release packaged as an extension, for specific customer usage.       
 
