@@ -5,7 +5,7 @@ The extension is published under GNU LGPL v3 open source license
 # Table of content
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
-- [XQuery versions compatibility](#compatibility)
+- [Groovy versions compatibility](#compatibility)
 - [CAST AIP versions compatibility](#aipcompatibility)
 - [Supported DBMS servers](#supporteddbms)
 - [Configuration instructions](#configuration)
